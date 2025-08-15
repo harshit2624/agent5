@@ -1,1 +1,1 @@
-web: gunicorn app_updated:app
+web: gunicorn app:app
